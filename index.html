@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificate Showcase</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-meter" aria-hidden="true"></div>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Portfolio credentials</p>
+          <h1 id="hero-title">Certificate Showcase</h1>
+          <p class="hero-byline">by Dasha Katkova</p>
+        </div>
+
+        <section class="featured-showcase" aria-labelledby="featured-title" data-featured-showcase data-reveal>
+          <div class="featured-toolbar">
+            <div>
+              <p class="panel-kicker">Featured credential</p>
+              <h2 id="featured-title" data-featured-title>Eagle of the Month Award</h2>
+            </div>
+            <div class="featured-controls" aria-label="Featured credential controls">
+              <button type="button" class="icon-button" data-featured-previous aria-label="Previous credential">
+                <span aria-hidden="true">&larr;</span>
+              </button>
+              <button type="button" class="icon-button" data-featured-next aria-label="Next credential">
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+
+          <a class="featured-frame" href="assets/certificates/eagle-of-the-month-award.jpg" data-featured-link target="_blank" rel="noopener">
+            <img
+              src="assets/certificates/eagle-of-the-month-award-preview.jpg"
+              alt="Eagle of the Month Award certificate"
+              data-featured-image
+            />
+          </a>
+
+          <div class="featured-meta">
+            <span data-featured-issuer>University Preparatory Academy</span>
+            <span data-featured-date>May 2026</span>
+          </div>
+        </section>
+      </section>
+
+      <section id="overview" class="section intro-grid">
+        <div class="section-copy" data-reveal>
+          <p class="section-kicker">Learning snapshot</p>
+          <h2>Programming, web design, AI, Linux, and developer tools.</h2>
+          <p>
+            This collection brings together certificates from Coursera, IBM, University of Michigan, and ScholarHat, plus academic and art awards. The work covers front-end development, Python
+            foundations, software engineering, Linux commands, GitHub, generative AI, and creative achievement.
+          </p>
+        </div>
+
+        <div class="stats-panel" data-reveal aria-label="Certificate statistics">
+          <div>
+            <span>22</span>
+            <p>Credentials</p>
+          </div>
+          <div>
+            <span>7</span>
+            <p>Categories</p>
+          </div>
+          <div>
+            <span>2026</span>
+            <p>Completion year</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="collection" class="collection-section" aria-labelledby="collection-title">
+        <div class="collection-heading" data-reveal>
+          <div class="section-copy">
+            <p class="section-kicker">Full collection</p>
+            <h2 id="collection-title">Credential gallery</h2>
+          </div>
+
+          <div class="filter-bar" aria-label="Filter certificates">
+            <button type="button" class="filter-button is-active" data-filter="all">All</button>
+            <button type="button" class="filter-button" data-filter="web">Web</button>
+            <button type="button" class="filter-button" data-filter="python">Python</button>
+            <button type="button" class="filter-button" data-filter="ai">AI</button>
+            <button type="button" class="filter-button" data-filter="tools">Tools</button>
+            <button type="button" class="filter-button" data-filter="awards">Awards</button>
+            <button type="button" class="filter-button" data-filter="html">HTML</button>
+          </div>
+        </div>
+
+        <div class="certificate-grid" data-reveal>
+          <article
+            class="certificate-card"
+            data-categories="awards"
+            data-title="Eagle of the Month Award"
+            data-issuer="University Preparatory Academy"
+            data-date="May 2026"
+            data-image="assets/certificates/eagle-of-the-month-award-preview.jpg"
+            data-source="assets/certificates/eagle-of-the-month-award.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/eagle-of-the-month-award-preview.jpg" alt="Eagle of the Month Award certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Awards</span>
+              <h3>Eagle of the Month Award</h3>
+              <p>University Preparatory Academy</p>
+              <p>May 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="awards"
+            data-title="2026 Logo Contest: Third Prize"
+            data-issuer="Almaden Valley Women's Club"
+            data-date="May 5, 2026"
+            data-image="assets/certificates/almaden-valley-logo-contest-award-preview.jpg"
+            data-source="assets/certificates/almaden-valley-logo-contest-award.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/almaden-valley-logo-contest-award-preview.jpg" alt="Almaden Valley Women's Club 2026 Logo Contest Third Prize certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Awards</span>
+              <h3>2026 Logo Contest: Third Prize</h3>
+              <p>Almaden Valley Women's Club</p>
+              <p>May 5, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="web"
+            data-title="Web Design for Everybody Specialization"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 3, 2026"
+            data-image="assets/certificates/web-dev-specialization.jpg"
+            data-source="assets/certificates/web-dev-specialization.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/web-dev-specialization.jpg" alt="Web Design for Everybody Specialization certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Web</span>
+              <h3>Web Design for Everybody Specialization</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 3, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="web html"
+            data-title="Introduction to HTML5"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 2, 2026"
+            data-image="assets/certificates/intro-html5.jpg"
+            data-source="assets/certificates/intro-html5.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/intro-html5.jpg" alt="Introduction to HTML5 certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Web</span>
+              <h3>Introduction to HTML5</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 2, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="web"
+            data-title="Introduction to CSS3"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 2, 2026"
+            data-image="assets/certificates/intro-css3.jpg"
+            data-source="assets/certificates/intro-css3.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/intro-css3.jpg" alt="Introduction to CSS3 certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Web</span>
+              <h3>Introduction to CSS3</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 2, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="web"
+            data-title="Interactivity with JavaScript"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 2, 2026"
+            data-image="assets/certificates/interactivity-js.jpg"
+            data-source="assets/certificates/interactivity-js.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/interactivity-js.jpg" alt="Interactivity with JavaScript certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Web</span>
+              <h3>Interactivity with JavaScript</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 2, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="web"
+            data-title="Advanced Styling with Responsive Design"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 2, 2026"
+            data-image="assets/certificates/responsive-design.jpg"
+            data-source="assets/certificates/responsive-design.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/responsive-design.jpg" alt="Advanced Styling with Responsive Design certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Web</span>
+              <h3>Advanced Styling with Responsive Design</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 2, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="web"
+            data-title="Web Design for Everybody Capstone"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 3, 2026"
+            data-image="assets/certificates/web-design-capstone.jpg"
+            data-source="assets/certificates/web-design-capstone.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/web-design-capstone.jpg" alt="Web Design for Everybody Capstone certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Web</span>
+              <h3>Web Design for Everybody Capstone</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 3, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="python"
+            data-title="Programming for Everybody (Getting Started with Python)"
+            data-issuer="University of Michigan and Coursera"
+            data-date="Apr 4, 2026"
+            data-image="assets/certificates/programming-python.jpg"
+            data-source="assets/certificates/programming-python.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/programming-python.jpg" alt="Programming for Everybody certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Python</span>
+              <h3>Programming for Everybody</h3>
+              <p>University of Michigan and Coursera</p>
+              <p>Apr 4, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="python"
+            data-title="PCEP: Python Setup"
+            data-issuer="Logical Operations and Coursera"
+            data-date="Apr 17, 2026"
+            data-image="assets/certificates/pcep-python-setup.jpg"
+            data-source="assets/certificates/pcep-python-setup.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/pcep-python-setup.jpg" alt="PCEP Python Setup certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Python</span>
+              <h3>PCEP: Python Setup</h3>
+              <p>Logical Operations and Coursera</p>
+              <p>Apr 17, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="python"
+            data-title="Certified Entry-Level Python Programmer"
+            data-issuer="Logical Operations and Coursera"
+            data-date="Apr 24, 2026"
+            data-image="assets/certificates/pcep-specialization.png"
+            data-source="assets/certificates/pcep-specialization.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/pcep-specialization.png" alt="Certified Entry-Level Python Programmer certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Python</span>
+              <h3>Certified Entry-Level Python Programmer</h3>
+              <p>Logical Operations and Coursera</p>
+              <p>Apr 24, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="python"
+            data-title="Python for Data Science and AI"
+            data-issuer="IBM Skills Network and Coursera"
+            data-date="Apr 26, 2026"
+            data-image="assets/certificates/python-data-science-ai.png"
+            data-source="assets/certificates/python-data-science-ai.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/python-data-science-ai.png" alt="Python for Data Science and AI certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Python</span>
+              <h3>Python for Data Science and AI</h3>
+              <p>IBM Skills Network and Coursera</p>
+              <p>Apr 26, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="python"
+            data-title="Python for Data Science and AI Digital Credential"
+            data-issuer="IBM Skills Network and Coursera"
+            data-date="Apr 26, 2026"
+            data-image="assets/certificates/python-data-science-ai-badge.png"
+            data-source="assets/certificates/python-data-science-ai-badge.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/python-data-science-ai-badge.png" alt="Python for Data Science and AI digital credential" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Python</span>
+              <h3>Python for Data Science and AI Digital Credential</h3>
+              <p>IBM Skills Network and Coursera</p>
+              <p>Apr 26, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="tools"
+            data-title="Introduction to Software Engineering"
+            data-issuer="IBM and Coursera"
+            data-date="Apr 27, 2026"
+            data-image="assets/certificates/software-engineering.jpg"
+            data-source="assets/certificates/software-engineering.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/software-engineering.jpg" alt="Introduction to Software Engineering certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Tools</span>
+              <h3>Introduction to Software Engineering</h3>
+              <p>IBM and Coursera</p>
+              <p>Apr 27, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="tools"
+            data-title="Getting Started with Git and GitHub"
+            data-issuer="IBM and Coursera"
+            data-date="2026"
+            data-image="assets/certificates/getting-started-git-github.png"
+            data-source="assets/certificates/getting-started-git-github.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/getting-started-git-github.png" alt="Getting Started with Git and GitHub certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Tools</span>
+              <h3>Getting Started with Git and GitHub</h3>
+              <p>IBM and Coursera</p>
+              <p>2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="tools"
+            data-title="Git and GitHub Essentials"
+            data-issuer="IBM Skills Network and Coursera"
+            data-date="Apr 30, 2026"
+            data-image="assets/certificates/git-github-essentials.png"
+            data-source="assets/certificates/git-github-essentials.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/git-github-essentials.png" alt="Git and GitHub Essentials certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Tools</span>
+              <h3>Git and GitHub Essentials</h3>
+              <p>IBM Skills Network and Coursera</p>
+              <p>Apr 30, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="tools"
+            data-title="Hands-on Introduction to Linux Commands and Shell Scripting"
+            data-issuer="IBM and Coursera"
+            data-date="Apr 29, 2026"
+            data-image="assets/certificates/linux-shell-scripting.jpg"
+            data-source="assets/certificates/linux-shell-scripting.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/linux-shell-scripting.jpg" alt="Linux Commands and Shell Scripting certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>Linux</span>
+              <h3>Linux Commands and Shell Scripting</h3>
+              <p>IBM and Coursera</p>
+              <p>Apr 29, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="ai"
+            data-title="Generative AI: Introduction and Applications"
+            data-issuer="IBM and Coursera"
+            data-date="May 3, 2026"
+            data-image="assets/certificates/generative-ai-intro.jpg"
+            data-source="assets/certificates/generative-ai-intro.jpg"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/generative-ai-intro.jpg" alt="Generative AI Introduction and Applications certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>AI</span>
+              <h3>Generative AI: Introduction and Applications</h3>
+              <p>IBM and Coursera</p>
+              <p>May 3, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="ai"
+            data-title="Generative AI: Introduction and Applications PDF Certificate"
+            data-issuer="IBM and Coursera"
+            data-date="May 3, 2026"
+            data-image="assets/certificates/generative-ai-intro-applications.png"
+            data-source="assets/certificates/generative-ai-intro-applications.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/generative-ai-intro-applications.png" alt="Generative AI Introduction and Applications PDF certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>AI</span>
+              <h3>Generative AI: Introduction and Applications PDF Certificate</h3>
+              <p>IBM and Coursera</p>
+              <p>May 3, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="ai"
+            data-title="Generative AI: Prompt Engineering Basics"
+            data-issuer="IBM and Coursera"
+            data-date="2026"
+            data-image="assets/certificates/prompt-engineering-basics.png"
+            data-source="assets/certificates/prompt-engineering-basics.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/prompt-engineering-basics.png" alt="Generative AI Prompt Engineering Basics certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>AI</span>
+              <h3>Generative AI: Prompt Engineering Basics</h3>
+              <p>IBM and Coursera</p>
+              <p>2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="html"
+            data-title="HTML Certification"
+            data-issuer="Courseal"
+            data-date="Mar 28, 2026"
+            data-image="assets/certificates/html-certification.png"
+            data-source="assets/certificates/html-certification.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/html-certification.png" alt="HTML Certification certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>HTML</span>
+              <h3>HTML Certification</h3>
+              <p>Courseal</p>
+              <p>Mar 28, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+
+          <article
+            class="certificate-card"
+            data-categories="html"
+            data-title="HTML Skill Test"
+            data-issuer="ScholarHat"
+            data-date="Mar 28, 2026"
+            data-image="assets/certificates/html-skill-test.png"
+            data-source="assets/certificates/html-skill-test.png"
+          >
+            <div class="certificate-image">
+              <img src="assets/certificates/html-skill-test.png" alt="HTML Skill Test certificate" loading="lazy" />
+            </div>
+            <div class="certificate-copy">
+              <span>HTML</span>
+              <h3>HTML Skill Test</h3>
+              <p>ScholarHat</p>
+              <p>Mar 28, 2026</p>
+            </div>
+            <div class="card-actions">
+              <button type="button" data-preview>Preview</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Certificate Showcase</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <div class="preview-modal" data-preview-modal hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+      <button type="button" class="modal-backdrop" data-preview-close aria-label="Close preview"></button>
+
+      <section class="modal-dialog" aria-label="Certificate preview">
+        <div class="modal-toolbar">
+          <div>
+            <p class="panel-kicker">Credential preview</p>
+            <h2 id="preview-title" data-modal-title>Eagle of the Month Award</h2>
+          </div>
+          <button type="button" class="modal-close" data-preview-close aria-label="Close preview">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <button type="button" class="modal-arrow previous" data-modal-previous aria-label="Previous certificate">
+            <span aria-hidden="true">&larr;</span>
+          </button>
+          <img src="assets/certificates/eagle-of-the-month-award-preview.jpg" alt="Eagle of the Month Award certificate" data-modal-image />
+          <button type="button" class="modal-arrow next" data-modal-next aria-label="Next certificate">
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="modal-meta">
+          <span data-modal-issuer>University Preparatory Academy</span>
+          <span data-modal-date>May 2026</span>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
